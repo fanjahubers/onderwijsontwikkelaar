@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="170 95 760 760" role="img" aria-label="Vrolijk lachend lampje met lichtstraaltjes">
+<g stroke="#6C4CF1" stroke-width="26" stroke-linecap="round">
+<path d="M540 170 L540 110"/><path d="M675 206 L705 154"/><path d="M405 206 L375 154"/>
+<path d="M774 305 L826 275"/><path d="M306 305 L254 275"/><path d="M810 440 L870 440"/><path d="M270 440 L210 440"/>
+</g>
+<path d="M540 220 C662 220 760 318 760 440 C760 520 715 575 670 615 C645 638 635 660 635 690 L445 690 C445 660 435 638 410 615 C365 575 320 520 320 440 C320 318 418 220 540 220 Z" fill="#FFD95A"/>
+<path d="M392 400 C400 330 446 284 500 268" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="22" stroke-linecap="round"/>
+<rect x="440" y="706" width="200" height="40" rx="20" fill="#10224A"/>
+<rect x="452" y="756" width="176" height="40" rx="20" fill="#10224A"/>
+<rect x="488" y="806" width="104" height="42" rx="21" fill="#10224A"/>
+<circle cx="480" cy="440" r="20" fill="#10224A"/><circle cx="600" cy="440" r="20" fill="#10224A"/>
+<circle cx="446" cy="492" r="20" fill="#FF8FA3" fill-opacity="0.55"/><circle cx="634" cy="492" r="20" fill="#FF8FA3" fill-opacity="0.55"/>
+<path d="M480 500 Q540 556 600 500" fill="none" stroke="#10224A" stroke-width="16" stroke-linecap="round"/>
+</svg>

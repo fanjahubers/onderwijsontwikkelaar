@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 118 560 312" role="img" aria-label="Sneeuwpop met zonnebril en een beker chocolademelk naast een versierde kerstboom">
+<ellipse cx="300" cy="412" rx="262" ry="14" fill="#8FB4E3" opacity=".28"/>
+<circle cx="50" cy="190" r="5" fill="#A9C6EC" opacity=".75"/><circle cx="84" cy="270" r="4" fill="#A9C6EC" opacity=".75"/><circle cx="236" cy="166" r="5" fill="#A9C6EC" opacity=".75"/><circle cx="282" cy="214" r="4" fill="#A9C6EC" opacity=".75"/><circle cx="300" cy="150" r="4" fill="#A9C6EC" opacity=".75"/><circle cx="482" cy="168" r="5" fill="#A9C6EC" opacity=".75"/><circle cx="566" cy="208" r="4" fill="#A9C6EC" opacity=".75"/><circle cx="250" cy="330" r="4" fill="#A9C6EC" opacity=".75"/>
+<g transform="translate(148 364) scale(1.2)"><rect x="-9" y="-6" width="18" height="30" rx="4" fill="#A9826A"/><path d="M0-150 46-84H-46Z" fill="#6DBB98"/><path d="M0-112 60-40H-60Z" fill="#5FB08C"/><path d="M0-74 74 4H-74Z" fill="#52A380"/><circle cx="-14" cy="-96" r="6.5" fill="#F9D684"/><circle cx="-30" cy="-52" r="6.5" fill="#E58CA0"/><circle cx="34" cy="-50" r="6.5" fill="#9FD0EC"/><circle cx="-46" cy="-8" r="6.5" fill="#9FD0EC"/><circle cx="22" cy="-12" r="6.5" fill="#E58CA0"/><circle cx="50" cy="-6" r="6.5" fill="#F9D684"/><path d="M0-176 6-160 23-160 10-149 15-133 0-143-15-133-10-149-23-160-6-160Z" fill="#F9D684"/></g>
+<g transform="translate(96 372)"><rect x="-32" y="0" width="52" height="40" rx="5" fill="#E58CA0"/><path d="M-10 0h9v40h-9z" fill="#F9D684"/><path d="M-6 0c-18-16-24 2 0 0 22 2 18-16 0 0" fill="none" stroke="#F9D684" stroke-width="6" stroke-linecap="round"/></g>
+<g transform="translate(190 384)"><rect width="40" height="30" rx="5" fill="#9FD0EC"/><path d="M16 0h8v30h-8z" fill="#fff"/><path d="M20 0c-14-13-20 2 0 0 18 2 15-13 0 0" fill="none" stroke="#6C88BF" stroke-width="5" stroke-linecap="round"/></g>
+<path d="M316 296C286 292 272 274 262 250M270 270l-18-2" fill="none" stroke="#A9826A" stroke-width="8" stroke-linecap="round"/>
+<g fill="#F7FAFF" stroke="#BCD2EF" stroke-width="4"><circle cx="392" cy="336" r="74"/><circle cx="392" cy="232" r="55"/></g>
+<path d="M326 378a76 76 0 0 0 132 0 90 90 0 0 1-132 0Z" fill="#D5E3F6"/>
+<path d="M346 268q46 28 92 0l6 20q-52 30-104 0Z" fill="#E58CA0"/><path d="M420 282l26 60-24 8-18-60Z" fill="#E58CA0"/><path d="M411 330l28-9M416 343l26-9" stroke="#fff" stroke-width="4"/>
+<circle cx="386" cy="326" r="6" fill="#34446B"/><circle cx="386" cy="354" r="6" fill="#34446B"/>
+<path d="M342 212h100" stroke="#34446B" stroke-width="6"/><path d="M350 210h38v12a19 17 0 0 1-38 0ZM398 210h38v12a19 17 0 0 1-38 0Z" fill="#34446B"/><path d="M358 215l10 12M406 215l10 12" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+<path d="M392 236l40 10-40 8Z" fill="#F2A65A" stroke="#F2A65A" stroke-width="4" stroke-linejoin="round"/>
+<path d="M366 254q14 16 32 12" fill="none" stroke="#34446B" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="354" cy="245" rx="9" ry="6" fill="#F6A5C0"/>
+<path d="M346 194q4-56 50-56t50 56Z" fill="#F9D684"/><g fill="#fff" stroke="#BCD2EF" stroke-width="3"><circle cx="396" cy="136" r="14"/><rect x="338" y="182" width="116" height="20" rx="10"/></g>
+<path d="M462 306C486 306 496 298 506 284" fill="none" stroke="#A9826A" stroke-width="8" stroke-linecap="round"/>
+<path d="M546 250q20 0 20 16t-24 16" fill="none" stroke="#F2A65A" stroke-width="8"/><path d="M496 240h52v40q0 14-14 14h-24q-14 0-14-14Z" fill="#F2A65A"/><ellipse cx="522" cy="240" rx="26" ry="7" fill="#93684F"/><circle cx="514" cy="238" r="5" fill="#fff"/><circle cx="527" cy="240" r="5" fill="#fff"/>
+<path d="M512 224q-7-9 0-17t0-17M530 224q-7-9 0-17t0-17" fill="none" stroke="#A9C6EC" stroke-width="4" stroke-linecap="round"/>
+</svg>
