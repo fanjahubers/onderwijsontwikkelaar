@@ -1,6 +1,7 @@
 """Zet een TikTok met lesdia's op de site. Gebruik: python3 toevoegen.py post.json <map met png's>
 post.json: {"naam","titel","soort": "economie"|"rekenen"|"taal","zin","stand" (alleen bij nieuws),"tiktok" (url),
  "dias": [["naam","titel"],["naam-oefen","titel"]], "nota": ["<p>html per dia</p>", ...]}
+Zonder lesdia's: "dias": [] en "nota": []; dan komt de TikTok alleen op de voorpagina.
 De map bevat <dia>.png voor elke dia en tiktok.png (eerste TikTok-dia)."""
 import html, json, pathlib, re, sys
 from PIL import Image
@@ -22,14 +23,15 @@ def plus(s, naam):
 
 les, voor = (R / 'lesdias/index.html').read_text(), (R / 'index.html').read_text()
 assert f'"{n}": {{"titel"' not in les and url not in voor, 'staat al op de site'
-label, knop = SOORT[p['soort']]
-obj = {'titel': p['titel'], 'soort': label, **({'stand': p['stand']} if p.get('stand') else {}), 'dias': p['dias'], 'nota': p['nota'], 'tiktok': url}
-les = een(les, 'const LESDIAS = {', 'const LESDIAS = {' + json.dumps(n) + ': ' + json.dumps(obj, ensure_ascii=False).replace('</', '<\\/') + ', ')
-les = plus(plus(les, 'Alles'), knop)
-klein = f"{len(p['dias'])} dia's: uitleg en oefenen" if len(p['dias']) > 1 else '1 dia'
-m = re.search(r'<small>(1 dia[^<]*)</small>', les)
-if len(p['dias']) == 1 and m: klein = m[1]
-les = een(les, 'id="lijst">\n', f'''id="lijst">
+if p['dias']:
+    label, knop = SOORT[p['soort']]
+    obj = {'titel': p['titel'], 'soort': label, **({'stand': p['stand']} if p.get('stand') else {}), 'dias': p['dias'], 'nota': p['nota'], 'tiktok': url}
+    les = een(les, 'const LESDIAS = {', 'const LESDIAS = {' + json.dumps(n) + ': ' + json.dumps(obj, ensure_ascii=False).replace('</', '<\\/') + ', ')
+    les = plus(plus(les, 'Alles'), knop)
+    klein = f"{len(p['dias'])} dia's: uitleg en oefenen" if len(p['dias']) > 1 else '1 dia'
+    m = re.search(r'<small>(1 dia[^<]*)</small>', les)
+    if len(p['dias']) == 1 and m: klein = m[1]
+    les = een(les, 'id="lijst">\n', f'''id="lijst">
       <li data-soort="{p['soort']}"><a href="#{n}"><img src="dia/klein/{n}.jpg" width="640" height="360" loading="lazy" alt=""><span class="label">{label}</span><b>{titel}</b><span class="st">{html.escape(p['zin'], quote=False)}</span><small>{klein}</small></a></li>
 ''')
 blok = re.search(r'<div class="tiktoks">\n(.*?)    </div>\n', voor, re.S)
@@ -40,14 +42,17 @@ nieuw = f'''      <a href="{url}" target="_blank" rel="noopener">
       </a>
 '''
 voor = voor.replace(blok[1], nieuw + ''.join(kaarten[:3]))
-voor, k = re.subn(r'(<a class="ld-verwijs".*?lesdias/dia/klein/)[a-z0-9-]+\.jpg', rf'\g<1>{n}.jpg', voor, count=1, flags=re.S)
-assert k == 1
+if p['dias']:
+    voor, k = re.subn(r'(<a class="ld-verwijs".*?lesdias/dia/klein/)[a-z0-9-]+\.jpg', rf'\g<1>{n}.jpg', voor, count=1, flags=re.S)
+    assert k == 1
 for d, _ in p['dias']:
     im = Image.open(U / f'{d}.png').convert('RGB')
     im.save(R / f'lesdias/dia/{d}.jpg', quality=90)
     im.resize((640, 360), Image.LANCZOS).save(R / f'lesdias/dia/klein/{d}.jpg', quality=90)
 Image.open(U / 'tiktok.png').convert('RGB').resize((540, 960), Image.LANCZOS).save(R / f'img/tiktok-{n}.jpg', quality=90)
 (R / 'lesdias/index.html').write_text(les); (R / 'index.html').write_text(voor)
+verwerkt = R / 'hulpmiddelen/tiktok/verwerkt.txt'
+verwerkt.write_text(url[-19:] + '\n' + verwerkt.read_text())
 i = les.index('const LESDIAS = ') + 16
 d, _ = json.JSONDecoder().raw_decode(les[i:])
 assert len(d) == les.count('<li data-soort=')
