@@ -55,7 +55,7 @@ const DAGOPENINGEN = [
     datum: '2026-12-17',
     onderwerp: 'Online shoppen',
     titel: 'Veel minder pakketjes uit China',
-    tekst: 'Er komen veel minder pakketjes uit China naar Nederland dan een jaar geleden. Dat komt door een nieuwe regel van de Europese Unie: sinds de zomer betaal je een paar euro extra heffing per pakketje van webshops als Temu en Shein. Daardoor zijn goedkope spullen ineens minder goedkoop. Europa wil zo eerlijker concurrentie voor winkels hier en minder afval.',
+    tekst: 'Er komen veel minder pakketjes uit China naar Nederland dan een jaar geleden. Dat komt door een nieuwe regel van de Europese Unie: sinds de zomer geldt er een extra heffing van een paar euro op goedkope pakketjes van webshops als Temu en Shein. Daardoor zijn goedkope spullen ineens minder goedkoop. Europa wil zo eerlijker concurrentie voor winkels hier en minder afval.',
     stelling: 'Het is goed dat bestellen bij Chinese webshops duurder wordt.',
     vragen: [
       'Bestel jij weleens bij Temu, Shein of AliExpress? Wat dan?',
