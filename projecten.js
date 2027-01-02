@@ -7,7 +7,7 @@
 // AANBOD = wat er op economievoorvmbo.nl te vinden is. PROJECTEN = de drie blokken bij Werk.
 const AANBOD = [
   {
-    titel: 'Ruim 60 lessen',
+    titel: 'Ruim 70 lessen',
     rol: 'Voor je les',
     tekst: 'Escaperooms, spellen, rekenlessen, theorie en lessen over het nieuws.',
     url: 'https://www.economievoorvmbo.nl/#/lessen',
